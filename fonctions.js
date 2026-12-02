@@ -29,3 +29,63 @@ function somme(tableauNombres){
 function afficheDansBody(texte){
     document.querySelector("body").innerHTML += texte
 }
+
+/**
+ * cette fonction dit bonjour a quelqu'un en console
+ * @param {String} prenom , le prenom de la personne 
+ * @returns {} rien
+ */
+function bonjour(prenom){
+    console.log(`Bonjour ${prenom}`)
+}
+
+bonjour("Fayçal")
+bonjour("a tous")
+
+
+
+// Role : affiche a quelq'un dans le document 
+// parametre : nom, prenom, le nome et prenom de la personne a saluer
+// retour : rien
+
+function BonjourDoc(prenom, nom){
+    afficheDansBody(`Bonjour ${prenom} ${nom}`)
+}
+
+
+
+//Role : Fait la moyenne d'un tableau de note passé en parametre
+// parametres : notes, le tableau de notes
+// retour : la moyenne calculée
+
+function moyenne(notes){
+    let somme = 0
+    notes.forEach(note=>{
+        somme = somme + note
+    })
+
+    let moyenne = somme / notes.length
+
+    return moyenne
+}
+
+
+
+let moyenneDeSacha = moyenne([18,15,12])
+console.log(`La moyenne de Sacha est de : ${moyenneDeSacha} /20`)
+
+
+
+// Trier le tableau pour faire apparaitre le minimum au debut
+function minimum(chiffres){
+   let tableauTrie = chiffres.sort((a, b) => a - b);
+   return tableauTrie[0]
+}
+
+console.log(minimum([42,1,5]))
+
+
+
+
+
+
